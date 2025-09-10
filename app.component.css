@@ -1,0 +1,51 @@
+.container {
+  max-width: 400px;
+  margin: 50px auto;
+  font-family: sans-serif;
+  text-align: center;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.input-section {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+input[type="text"] {
+  flex-grow: 1;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+button {
+  padding: 10px 15px;
+  border: none;
+  background-color: #007bff;
+  color: white;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.weather-display {
+  margin-top: 20px;
+}
+
+.temperature {
+  font-size: 3rem;
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+.description {
+  text-transform: capitalize;
+  font-style: italic;
+}
+
+.error-message {
+  color: #d32f2f;
+  margin-top: 20px;
+}

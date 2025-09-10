@@ -1,0 +1,17 @@
+<div class="container">
+  <h1>weather App</h1>
+
+  <div class="input-section">
+    <input type=""text placeholder="enter city name"[(ngModel)]="cityName">
+    <button (click)="getWeather()">Get Weather</button>
+  </div>
+  <div *ngIf="weatherData" class ="weather-display">
+    <h2>{{ weatherData.name}},{{weatherData.sys.country}}</h2>
+    <p class="temperature">{{ weatherData.main.temp}} °C</p>
+    <p class="description">{{ weatherData.weather[0].description}}</p>
+  </div>
+
+  <div *ngIf="errorMessage" class="error-message">
+    <p>{{errorMessage}}</p>
+  </div>
+</div>
